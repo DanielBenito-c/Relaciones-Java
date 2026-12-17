@@ -1,0 +1,10 @@
+﻿@startuml
+class Edificio {
+  - habitaciones : List<Habitacion>
+}
+
+class Habitacion {
+}
+
+Edificio "1" *--> "0..*" Habitacion
+@enduml
