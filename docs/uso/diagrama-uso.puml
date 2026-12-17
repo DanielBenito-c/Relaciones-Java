@@ -1,0 +1,12 @@
+﻿@startuml
+class Documento {
+  - contenido : String
+  + getContenido() : String
+}
+
+class Impresora {
+  + imprimir(doc : Documento) : void
+}
+
+Impresora ..> Documento : <<use>>
+@enduml
