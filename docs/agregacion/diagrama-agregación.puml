@@ -1,0 +1,10 @@
+﻿@startuml
+class Coche {
+  - ruedas : List<Rueda>
+}
+
+class Rueda {
+}
+
+Coche "1" o--> "0..*" Rueda
+@enduml
