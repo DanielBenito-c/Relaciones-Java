@@ -1,0 +1,10 @@
+﻿@startuml
+class Estudiante {
+  - cursos : List<Curso>
+}
+
+class Curso {
+}
+
+Estudiante "0..*" --> "0..*" Curso
+@enduml
